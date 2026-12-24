@@ -1,2 +1,2 @@
 # Volumetric Display 
-This is the code for a volumetric display that I designed and built. The code includes a display driver that runs on one thread and an animations library and handler that runs on the other thread with solid voxel models and particle support. For more information, refer to the Volumetric Display page on my portfolio website. 
+This is the code for a volumetric display that I designed and built. The code includes a display driver that runs on one esp32 core and an animations library and handler that runs on the other core with solid voxel models and particle support. For more information, refer to the Volumetric Display page on my portfolio website. 
